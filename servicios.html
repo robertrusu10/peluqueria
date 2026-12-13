@@ -1,71 +1,145 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>APeluquería | Servicios y Tarifas</title>
-    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Plus+Jakarta+Sans:wght@300;400;500&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Servicios y tarifas · Lino — Demo | Code by Rusu</title>
+  <meta name="description" content="Carta de servicios y tarifas: corte y estilismo, color y mechas, barbería y arreglo de barba, tratamientos capilares. Duración estimada y precio de cada servicio.">
+  <meta name="theme-color" content="#F3EFEA">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23191614'/%3E%3Ctext x='16' y='23' text-anchor='middle' font-family='Georgia,serif' font-size='20' fill='%23A67B5B'%3EL%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
 </head>
 <body>
+  <a class="skip-link" href="#main">Saltar al contenido</a>
 
-   <!-- CABECERA -->
-    <header class="header">
-        <a href="index.html" class="logo" style="text-decoration: none; color: inherit;">Peluquería | Code by Rusu<span></span></a>
-        <nav class="nav-links">
-            <a href="index.html">Inicio</a>
-            <a href="servicios.html" style="color: var(--accent);">Servicios</a>
-            <a href="trabajos.html">Trabajos</a>
-            <a href="elsalon.html">El Salón</a>
-        </nav>
-        <div class="header-right">
-            <a href="index.html#reserva" class="btn-reserva-nav">Reservar Cita</a>
+  <!-- CABECERA -->
+  <header class="site-header" data-header>
+    <div class="container header__inner">
+      <a class="brand" href="index.html" aria-label="Lino, estudio de peluquería — inicio">
+        <span class="brand__name">Lino<span>.</span></span>
+        <span class="brand__tag">Estudio de peluquería</span>
+      </a>
+      <nav class="nav" id="nav" aria-label="Principal">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="index.html"><span class="nav__num">01</span>Inicio</a></li>
+          <li><a class="nav__link" href="servicios.html" aria-current="page"><span class="nav__num">02</span>Servicios</a></li>
+          <li><a class="nav__link" href="trabajos.html"><span class="nav__num">03</span>Trabajos</a></li>
+          <li><a class="nav__link" href="elsalon.html"><span class="nav__num">04</span>El salón</a></li>
+        </ul>
+        <p class="nav__foot">Martes a viernes · 10:00–14:00 / 16:00–20:00<br>Sábado · 09:30–15:00<br>Proyecto conceptual · Demo interactiva</p>
+      </nav>
+      <button type="button" class="btn btn--small header__cta" data-book>Reservar cita</button>
+      <button type="button" class="burger" data-burger aria-controls="nav" aria-expanded="false" aria-label="Abrir menú"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-head">
+      <div class="container page-head__grid">
+        <div>
+          <p class="eyebrow" data-reveal>Carta · 20 servicios</p>
+          <h1 class="h1" data-reveal style="--d:1">Servicios y <em>tarifas</em>.</h1>
         </div>
-        <div class="menu-toggle" id="mobile-menu">☰</div>
-    </header>
-
-    <!-- CONTENIDO SERVICIOS -->
-    <section class="services-section" style="padding-top: 160px;">
-        <div class="section-title">
-            <span class="sub-tag">Nuestra Carta</span>
-            <h2>Servicios & Tarifas</h2>
-            <p>Rituales de cuidado capilar y estilismo de precisión.</p>
-        </div>
-
-        <div class="services-grid" style="max-width: 1200px; margin: 0 auto;">
-            <div class="service-card">
-                <div class="service-header">
-                    <h3>Corte & Estilismo</h3>
-                    <span class="price">35 €</span>
-                </div>
-                <p>Asesoramiento de imagen, lavado con ritual de aromaterapia, corte de precisión a tijera/máquina y peinado de acabado.</p>
-            </div>
-
-            <div class="service-card">
-                <div class="service-header">
-                    <h3>Arreglo de Barba Pro</h3>
-                    <span class="price">22 €</span>
-                </div>
-                <p>Perfilado con navaja clásica, toallas calientes con aceites esenciales y tratamiento hidratante de barba.</p>
-            </div>
-
-            <div class="service-card">
-                <div class="service-header">
-                    <h3>Color & Matiz</h3>
-                    <span class="price">Desde 50 €</span>
-                </div>
-                <p>Coloración sin amoníaco, mechas balayage personalizadas y baños de color para potenciar el brillo natural.</p>
-            </div>
-
-            <div class="service-card">
-                <div class="service-header">
-                    <h3>Tratamiento Orgánico</h3>
-                    <span class="price">40 €</span>
-                </div>
-                <p>Hidratación profunda con keratina botánica y masaje capilar relajante para revitalizar el cuero cabelludo.</p>
-            </div>
-        </div>
+        <p class="lead" data-reveal style="--d:2">Precios para cabello de largo medio, con lavado y acabado incluidos. Antes de empezar te confirmamos la duración y el importe final; si algo cambia, lo hablamos contigo primero.</p>
+      </div>
     </section>
-<script src="js/app.js"></script>
+
+    <section aria-label="Carta de servicios">
+    <div class="filter-bar" data-filter-bar="#carta" data-count=".item">
+      <div class="container filter-bar__inner">
+        <span class="filter-bar__label" id="filtro-label">Filtrar</span>
+        <div class="chips" role="group" aria-labelledby="filtro-label">
+          <button type="button" class="chip" data-filter="todos" aria-pressed="true">Todo<span class="chip__count" aria-hidden="true"></span></button>
+          <button type="button" class="chip" data-filter="corte" aria-pressed="false">Corte &amp; Estilismo<span class="chip__count" aria-hidden="true"></span></button>
+          <button type="button" class="chip" data-filter="color" aria-pressed="false">Color &amp; Mechas<span class="chip__count" aria-hidden="true"></span></button>
+          <button type="button" class="chip" data-filter="barberia" aria-pressed="false">Barbería<span class="chip__count" aria-hidden="true"></span></button>
+          <button type="button" class="chip" data-filter="tratamientos" aria-pressed="false">Tratamientos<span class="chip__count" aria-hidden="true"></span></button>
+        </div>
+        <p class="visually-hidden" aria-live="polite" data-filter-status></p>
+      </div>
+    </div>
+
+    <div class="container">
+      <div id="carta" data-filter-target>
+        <noscript><p class="lead" style="padding-block:3rem">Activa JavaScript para ver la carta completa de servicios.</p></noscript>
+      </div>
+    </div>
+    </section>
+
+    <section class="section section--deep" aria-labelledby="notas-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow" data-reveal>Antes de reservar</p>
+            <h2 class="h2" id="notas-title" data-reveal style="--d:1">Tres cosas que conviene <em>saber</em>.</h2>
+          </div>
+          <div data-reveal style="--d:2">
+            <button type="button" class="btn" data-book="diagnostico">Reservar solo diagnóstico <span class="btn__arrow" aria-hidden="true">→</span></button>
+          </div>
+        </div>
+        <div class="notes">
+          <div class="note" data-reveal>
+            <span class="step__num">i.</span>
+            <h3>Diagnóstico incluido</h3>
+            <p>Quince minutos para estudiar facciones, textura y rutina. No se cobra aparte y puedes reservarlo solo si aún no sabes qué quieres.</p>
+          </div>
+          <div class="note" data-reveal style="--d:1">
+            <span class="step__num">ii.</span>
+            <h3>Precios «desde»</h3>
+            <p>En color y alisado el importe depende del largo y la densidad. Te damos la cifra exacta tras el diagnóstico, antes de mezclar nada.</p>
+          </div>
+          <div class="note" data-reveal style="--d:2">
+            <span class="step__num">iii.</span>
+            <h3>Cambios con margen</h3>
+            <p>Puedes mover o cancelar tu cita hasta 24 horas antes. Así podemos ofrecer ese hueco a otra persona de la lista de espera.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- PIE -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <a class="brand" href="index.html"><span class="brand__name">Lino<span>.</span></span><span class="brand__tag">Estudio de peluquería</span></a>
+          <p>Corte adaptado a tus facciones, coloración de base vegetal, barbería clásica y tratamientos capilares.</p>
+          <p class="footer__demo">Proyecto conceptual · Demo interactiva</p>
+        </div>
+        <div>
+          <h2 class="footer__title">Horario</h2>
+          <dl class="hours">
+            <div><dt>Martes – viernes</dt><dd>10:00–14:00<br>16:00–20:00</dd></div>
+            <div><dt>Sábado</dt><dd>09:30–15:00</dd></div>
+            <div><dt>Domingo y lunes</dt><dd>Cerrado</dd></div>
+          </dl>
+        </div>
+        <nav class="footer__nav" aria-label="Pie de página">
+          <h2 class="footer__title">Navegación</h2>
+          <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="servicios.html" aria-current="page">Servicios y tarifas</a></li>
+            <li><a href="trabajos.html">Trabajos</a></li>
+            <li><a href="elsalon.html">El salón y equipo</a></li>
+          </ul>
+        </nav>
+        <div class="footer__book">
+          <h2 class="footer__title">Reservas</h2>
+          <p>Online y en menos de un minuto. Si dudas entre dos servicios, elige el diagnóstico y lo resolvemos en el salón.</p>
+          <button type="button" class="btn btn--light btn--small" data-book>Reservar cita</button>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© <span data-year>2026</span> Lino · Estudio ficticio, sin dirección ni datos de contacto reales.</p>
+        <p>Web demo diseñada por Code by Rusu</p>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>

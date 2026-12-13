@@ -1,43 +1,222 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Peluquería | El Salón</title>
-    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Plus+Jakarta+Sans:wght@300;400;500&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>El salón y el equipo · Lino — Demo | Code by Rusu</title>
+  <meta name="description" content="Filosofía del estudio, el equipo de estilistas y el espacio: cuatro puestos, agendas sin solapes y coloración de base vegetal.">
+  <meta name="theme-color" content="#F3EFEA">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23191614'/%3E%3Ctext x='16' y='23' text-anchor='middle' font-family='Georgia,serif' font-size='20' fill='%23A67B5B'%3EL%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
 </head>
 <body>
+  <a class="skip-link" href="#main">Saltar al contenido</a>
 
-    <!-- CABECERA -->
-    <header class="header">
-        <a href="index.html" class="logo" style="text-decoration: none; color: inherit;">Peluquería | Code by Rusu<span></span></a>
-        <nav class="nav-links">
-            <a href="index.html">Inicio</a>
-            <a href="servicios.html">Servicios</a>
-            <a href="trabajos.html">Trabajos</a>
-            <a href="elsalon.html" style="color: var(--accent);">El Salón</a>
-        </nav>
-        <div class="header-right">
-            <a href="index.html#reserva" class="btn-reserva-nav">Reservar Cita</a>
-        </div>
-        <div class="menu-toggle" id="mobile-menu">☰</div>
-    </header>
+  <!-- CABECERA -->
+  <header class="site-header" data-header>
+    <div class="container header__inner">
+      <a class="brand" href="index.html" aria-label="Lino, estudio de peluquería — inicio">
+        <span class="brand__name">Lino<span>.</span></span>
+        <span class="brand__tag">Estudio de peluquería</span>
+      </a>
+      <nav class="nav" id="nav" aria-label="Principal">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="index.html"><span class="nav__num">01</span>Inicio</a></li>
+          <li><a class="nav__link" href="servicios.html"><span class="nav__num">02</span>Servicios</a></li>
+          <li><a class="nav__link" href="trabajos.html"><span class="nav__num">03</span>Trabajos</a></li>
+          <li><a class="nav__link" href="elsalon.html" aria-current="page"><span class="nav__num">04</span>El salón</a></li>
+        </ul>
+        <p class="nav__foot">Martes a viernes · 10:00–14:00 / 16:00–20:00<br>Sábado · 09:30–15:00<br>Proyecto conceptual · Demo interactiva</p>
+      </nav>
+      <button type="button" class="btn btn--small header__cta" data-book>Reservar cita</button>
+      <button type="button" class="burger" data-burger aria-controls="nav" aria-expanded="false" aria-label="Abrir menú"><span></span><span></span></button>
+    </div>
+  </header>
 
-    <!-- CONTENIDO EL SALÓN -->
-    <section class="about-salon-section" style="padding-top: 180px;">
-        <div class="salon-container">
-            <div class="salon-text">
-                <span class="sub-tag">Atmósfera Exclusiva</span>
-                <h2>Un refugio de desconexión y diseño</h2>
-                <p>Más que una peluquería, Atelier es un espacio concebido para cuidar de ti. Cuidamos cada detalle sensorial: iluminación tenue, música ambiente seleccionada, café de especialidad y una atención individualizada donde tú eres el único protagonista.</p>
-                <p style="margin-top: 20px;">Nuestras instalaciones combinan arquitectura brutalista en hormigón visto con mobiliario de diseño italiano en cuero y maderas nobles.</p>
-            </div>
-            <div class="salon-image">
-                <img src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?auto=format&fit=crop&w=1000&q=80" alt="Interior del Salón">
-            </div>
+  <main id="main">
+    <section class="page-head">
+      <div class="container page-head__grid">
+        <div>
+          <p class="eyebrow" data-reveal>El salón · Equipo</p>
+          <h1 class="h1" data-reveal style="--d:1">Un estudio pequeño, <em>a propósito</em>.</h1>
         </div>
+        <p class="lead" data-reveal style="--d:2">Cuatro puestos, tres estilistas y una agenda que deja aire entre cita y cita. Preferimos hacer menos servicios al día y que cada uno salga bien a la primera.</p>
+      </div>
     </section>
-<script src="js/app.js"></script>
+
+    <div class="container wide-media" data-reveal>
+      <figure>
+        <div class="frame">
+          <img
+            src="https://images.unsplash.com/photo-1633681926022-84c23e8cb2d6?auto=format&fit=crop&w=1600&h=686&q=75"
+            srcset="https://images.unsplash.com/photo-1633681926022-84c23e8cb2d6?auto=format&fit=crop&w=800&h=600&q=75 800w,
+                    https://images.unsplash.com/photo-1633681926022-84c23e8cb2d6?auto=format&fit=crop&w=1600&h=686&q=75 1600w"
+            sizes="(max-width: 1240px) 100vw, 1240px"
+            width="1600" height="686"
+            alt="Interior del salón con tocadores iluminados y suelo de mármol"
+            decoding="async">
+        </div>
+        <figcaption class="caption"><span>Fig. 01</span><span>Sala principal · cuatro puestos de corte y color</span></figcaption>
+      </figure>
+    </div>
+
+    <!-- FILOSOFÍA -->
+    <section class="section" aria-labelledby="filosofia-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow" data-reveal>01 — Filosofía</p>
+            <h2 class="h2" id="filosofia-title" data-reveal style="--d:1">Lo que hacemos igual con <em>cada persona</em>.</h2>
+          </div>
+          <p class="lead" data-reveal style="--d:2">No hay un estilo de la casa. Hay una forma de trabajar que repetimos siempre, cambie el corte o el color.</p>
+        </div>
+        <ol class="principles">
+          <li class="principle" data-reveal>
+            <span class="principle__num">01</span>
+            <h3>Escuchar antes de cortar</h3>
+            <p>El diagnóstico no es un trámite: preguntamos por tu rutina, tus fotos de referencia y lo que no te gustó la última vez.</p>
+          </li>
+          <li class="principle" data-reveal>
+            <span class="principle__num">02</span>
+            <h3>Cortar para tus facciones</h3>
+            <p>Leemos la forma del rostro, la línea de la mandíbula y los remolinos para decidir largos, capas y peso.</p>
+          </li>
+          <li class="principle" data-reveal>
+            <span class="principle__num">03</span>
+            <h3>Color que crece bien</h3>
+            <p>Fórmulas de base vegetal y técnicas difuminadas para que la raíz no te obligue a volver en tres semanas.</p>
+          </li>
+          <li class="principle" data-reveal>
+            <span class="principle__num">04</span>
+            <h3>Decirte la verdad</h3>
+            <p>Si un cambio no va a funcionar en tu tipo de pelo, te lo explicamos y te proponemos una alternativa realista.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- EQUIPO -->
+    <section class="section is-dark" aria-labelledby="equipo-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow" data-reveal>02 — Equipo</p>
+            <h2 class="h2" id="equipo-title" data-reveal style="--d:1">Tres manos, tres <em>especialidades</em>.</h2>
+          </div>
+          <p class="lead" data-reveal style="--d:2">Al reservar puedes elegir estilista o dejarlo en «indiferente»: te asignamos a quien mejor encaje con el servicio.</p>
+        </div>
+        <div class="team">
+          <article class="member" data-reveal>
+            <span class="member__mono" aria-hidden="true">LF</span>
+            <h3 class="h3">Lucía Ferrer</h3>
+            <p class="member__role">Dirección creativa · Color</p>
+            <p>Especializada en coloración vegetal y balayage a mano alzada. Formula cada mezcla delante de ti y te explica por qué.</p>
+            <ul class="tags"><li>Balayage</li><li>Color vegetal</li><li>Diagnóstico</li></ul>
+            <button type="button" class="text-link" data-book="balayage">Reservar color <span class="btn__arrow" aria-hidden="true">→</span></button>
+          </article>
+          <article class="member" data-reveal style="--d:1">
+            <span class="member__mono" aria-hidden="true">MV</span>
+            <h3 class="h3">Marco Vidal</h3>
+            <p class="member__role">Barbería clásica</p>
+            <p>Formado en barbería tradicional. Navaja, toalla caliente y degradados limpios que siguen bien a las tres semanas.</p>
+            <ul class="tags"><li>Navaja</li><li>Degradados</li><li>Afeitado</li></ul>
+            <button type="button" class="text-link" data-book="corte-barba">Reservar barbería <span class="btn__arrow" aria-hidden="true">→</span></button>
+          </article>
+          <article class="member" data-reveal style="--d:2">
+            <span class="member__mono" aria-hidden="true">IS</span>
+            <h3 class="h3">Inés Soler</h3>
+            <p class="member__role">Corte · Tratamientos</p>
+            <p>Corte en seco para rizos y melenas con textura, y la parte de cuidado que hace que el corte dure más.</p>
+            <ul class="tags"><li>Corte en seco</li><li>Rizo</li><li>Tratamientos</li></ul>
+            <button type="button" class="text-link" data-book="corte-mujer">Reservar corte <span class="btn__arrow" aria-hidden="true">→</span></button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ESPACIO -->
+    <section class="section" aria-labelledby="espacio-title">
+      <div class="container split split--reverse">
+        <div class="space-grid">
+          <figure data-reveal>
+            <div class="frame"><img src="https://images.unsplash.com/photo-1600948836101-f9ffda59d250?auto=format&fit=crop&w=700&h=875&q=75" width="700" height="875" alt="Tocadores con espejos redondos y sillones negros" loading="lazy" decoding="async"></div>
+            <figcaption class="caption"><span>Fig. 02</span><span>Tocadores</span></figcaption>
+          </figure>
+          <figure data-reveal style="--d:1">
+            <div class="frame"><img src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&w=700&h=875&q=75" width="700" height="875" alt="Puesto de barbería con sillón clásico y pared de ladrillo" loading="lazy" decoding="async"></div>
+            <figcaption class="caption"><span>Fig. 03</span><span>Rincón de barbería</span></figcaption>
+          </figure>
+        </div>
+        <div class="split__text">
+          <p class="eyebrow" data-reveal>03 — El espacio</p>
+          <h2 class="h2" id="espacio-title" data-reveal style="--d:1">Luz natural, ruido <em>bajo</em>.</h2>
+          <p class="prose" data-reveal style="--d:2">Los puestos de corte miran a la ventana para juzgar el color con luz real. La barbería tiene su propio rincón, con sillón clásico y su propio ritmo.</p>
+          <p class="prose" data-reveal style="--d:2">Música a volumen de conversación, café o infusión mientras actúa el color y wifi si necesitas trabajar. Nada de prisas en el lavacabezas.</p>
+          <dl class="receipt" data-reveal style="--d:3">
+            <div><dt>Martes – viernes</dt><dd class="mono">10:00–14:00 · 16:00–20:00</dd></div>
+            <div><dt>Sábado</dt><dd class="mono">09:30–15:00</dd></div>
+            <div><dt>Domingo y lunes</dt><dd class="mono">Cerrado</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section class="section is-dark cta" aria-labelledby="cta-title">
+      <div class="container cta__inner">
+        <div>
+          <p class="eyebrow" data-reveal>Reserva</p>
+          <h2 class="h2" id="cta-title" data-reveal style="--d:1">Elige estilista o déjalo en nuestras <em>manos</em>.</h2>
+        </div>
+        <div class="cta__actions" data-reveal style="--d:2">
+          <button type="button" class="btn btn--light" data-book>Reservar cita <span class="btn__arrow" aria-hidden="true">→</span></button>
+          <a class="btn btn--ghost-light" href="servicios.html">Ver tarifas</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- PIE -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <a class="brand" href="index.html"><span class="brand__name">Lino<span>.</span></span><span class="brand__tag">Estudio de peluquería</span></a>
+          <p>Corte adaptado a tus facciones, coloración de base vegetal, barbería clásica y tratamientos capilares.</p>
+          <p class="footer__demo">Proyecto conceptual · Demo interactiva</p>
+        </div>
+        <div>
+          <h2 class="footer__title">Horario</h2>
+          <dl class="hours">
+            <div><dt>Martes – viernes</dt><dd>10:00–14:00<br>16:00–20:00</dd></div>
+            <div><dt>Sábado</dt><dd>09:30–15:00</dd></div>
+            <div><dt>Domingo y lunes</dt><dd>Cerrado</dd></div>
+          </dl>
+        </div>
+        <nav class="footer__nav" aria-label="Pie de página">
+          <h2 class="footer__title">Navegación</h2>
+          <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="servicios.html">Servicios y tarifas</a></li>
+            <li><a href="trabajos.html">Trabajos</a></li>
+            <li><a href="elsalon.html" aria-current="page">El salón y equipo</a></li>
+          </ul>
+        </nav>
+        <div class="footer__book">
+          <h2 class="footer__title">Reservas</h2>
+          <p>Online y en menos de un minuto. Si dudas entre dos servicios, elige el diagnóstico y lo resolvemos en el salón.</p>
+          <button type="button" class="btn btn--light btn--small" data-book>Reservar cita</button>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© <span data-year>2026</span> Lino · Estudio ficticio, sin dirección ni datos de contacto reales.</p>
+        <p>Web demo diseñada por Code by Rusu</p>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>

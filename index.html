@@ -1,118 +1,290 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Peluqueria | Code by Rusu</title>
-    <!-- Fuentes de Google elegantes -->
-    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Plus+Jakarta+Sans:wght@300;400;500&display=swap" rel="stylesheet">
-    <meta property="og:type" content="website">
-<meta property="og:url" content="https://robertrusu10.github.io/peluqueria/">
-<meta property="og:title" content="Peluquería | Code by Rusu">
-<meta property="og:description" content="Un espacio exclusivo diseñado para redefinir tu imagen personal mediante técnicas de precisión.">
-<meta property="og:image" content="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1200&q=80">
-    <link rel="stylesheet" href="css/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lino · Estudio de peluquería — Demo | Code by Rusu</title>
+  <meta name="description" content="Estudio de peluquería conceptual: diagnóstico previo, corte adaptado a tus facciones, coloración de base vegetal, barbería clásica y tratamientos capilares. Demo interactiva.">
+  <meta name="theme-color" content="#F3EFEA">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://robertrusu10.github.io/peluqueria/">
+  <meta property="og:title" content="Lino · Estudio de peluquería — Demo | Code by Rusu">
+  <meta property="og:description" content="Un corte pensado para tu cara, no para la tendencia. Proyecto conceptual · Demo interactiva.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1560869713-7d0a29430803?auto=format&fit=crop&w=1200&h=630&q=75">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23191614'/%3E%3Ctext x='16' y='23' text-anchor='middle' font-family='Georgia,serif' font-size='20' fill='%23A67B5B'%3EL%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
 </head>
 <body>
+  <a class="skip-link" href="#main">Saltar al contenido</a>
 
   <!-- CABECERA -->
-    <header class="header">
-        <!-- 1. Logo (Izquierda) -->
-        <a href="index.html" class="logo" style="text-decoration: none; color: inherit;">Peluquería | Code By Rusu<span></span></a>
-        
-        <!-- 2. Menú (Centro) -->
-        <nav class="nav-links">
-            <a href="index.html">Inicio</a>
-            <a href="servicios.html">Servicios</a>
-            <a href="trabajos.html">Trabajos</a>
-            <a href="elsalon.html">El Salón</a>
-        </nav>
+  <header class="site-header" data-header>
+    <div class="container header__inner">
+      <a class="brand" href="index.html" aria-label="Lino, estudio de peluquería — inicio">
+        <span class="brand__name">Lino<span>.</span></span>
+        <span class="brand__tag">Estudio de peluquería</span>
+      </a>
+      <nav class="nav" id="nav" aria-label="Principal">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="index.html" aria-current="page"><span class="nav__num">01</span>Inicio</a></li>
+          <li><a class="nav__link" href="servicios.html"><span class="nav__num">02</span>Servicios</a></li>
+          <li><a class="nav__link" href="trabajos.html"><span class="nav__num">03</span>Trabajos</a></li>
+          <li><a class="nav__link" href="elsalon.html"><span class="nav__num">04</span>El salón</a></li>
+        </ul>
+        <p class="nav__foot">Martes a viernes · 10:00–14:00 / 16:00–20:00<br>Sábado · 09:30–15:00<br>Proyecto conceptual · Demo interactiva</p>
+      </nav>
+      <button type="button" class="btn btn--small header__cta" data-book>Reservar cita</button>
+      <button type="button" class="burger" data-burger aria-controls="nav" aria-expanded="false" aria-label="Abrir menú"><span></span><span></span></button>
+    </div>
+  </header>
 
-        <!-- 3. Botón Reserva (Derecha) -->
-        <div class="header-right">
-            <a href="index.html#reserva" class="btn-reserva-nav">Reservar Cita</a>
-        </div>
-        <div class="menu-toggle" id="mobile-menu">☰</div>
-    </header>
-
-    <!-- HERO SECTION -->
+  <main id="main">
+    <!-- HERO -->
     <section class="hero">
-        <div class="hero-content">
-            <span class="sub-tag">Corte & Estilo de Autor</span>
-            <h1>El arte del detalle en cada cabello.</h1>
-            <p>Un espacio exclusivo diseñado para redefinir tu imagen personal mediante técnicas de precisión y productos orgánicos de alta gama.</p>
-            <a href="#reserva" class="btn-primary">Pedir Cita Online</a>
+      <div class="container hero__grid">
+        <div class="hero__text">
+          <p class="eyebrow" data-reveal>Corte · Color · Barbería · Cuidado</p>
+          <h1 class="h1" data-reveal style="--d:1">Un corte pensado para tu <em>cara</em>, no para la tendencia.</h1>
+          <p class="lead" data-reveal style="--d:2">Cada cita empieza con un diagnóstico: cómo crece tu pelo, qué facciones queremos acompañar y cuánto tiempo te apetece dedicarle por la mañana. Después, tijera.</p>
+          <div class="hero__actions" data-reveal style="--d:3">
+            <button type="button" class="btn" data-book>Reservar cita <span class="btn__arrow" aria-hidden="true">→</span></button>
+            <a class="btn btn--ghost" href="servicios.html">Ver tarifas</a>
+          </div>
+          <ul class="facts" data-reveal style="--d:4">
+            <li><span class="facts__k">Diagnóstico</span><span class="facts__v">Incluido siempre</span></li>
+            <li><span class="facts__k">Coloración</span><span class="facts__v">Base vegetal</span></li>
+            <li><span class="facts__k">Agenda</span><span class="facts__v">Martes a sábado</span></li>
+          </ul>
         </div>
+        <figure class="hero__media" data-reveal style="--d:2">
+          <div class="frame">
+            <img
+              src="https://images.unsplash.com/photo-1560869713-7d0a29430803?auto=format&fit=crop&w=1000&h=1250&q=75"
+              srcset="https://images.unsplash.com/photo-1560869713-7d0a29430803?auto=format&fit=crop&w=640&h=800&q=75 640w,
+                      https://images.unsplash.com/photo-1560869713-7d0a29430803?auto=format&fit=crop&w=1000&h=1250&q=75 1000w,
+                      https://images.unsplash.com/photo-1560869713-7d0a29430803?auto=format&fit=crop&w=1400&h=1750&q=75 1400w"
+              sizes="(max-width: 900px) 100vw, 46vw"
+              width="1000" height="1250"
+              alt="Estilista marcando ondas con tenacilla sobre una melena castaña"
+              fetchpriority="high" decoding="async">
+          </div>
+          <figcaption class="caption"><span>Fig. 01</span><span>Ondas al agua · acabado natural</span></figcaption>
+        </figure>
+      </div>
     </section>
 
-    <!-- SECCIÓN DE SERVICIOS (BENTO GRID) -->
-    <section id="servicios" class="services-section">
-        <div class="section-title">
-            <h2>Nuestros Servicios</h2>
-            <p>Tarifa general y rituales de cuidado capilar.</p>
+    <!-- MÉTODO -->
+    <section class="section section--rule" aria-labelledby="metodo-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow" data-reveal>01 — Método</p>
+            <h2 class="h2" id="metodo-title" data-reveal style="--d:1">Cuatro pasos, siempre en el mismo <em>orden</em>.</h2>
+          </div>
+          <p class="lead" data-reveal style="--d:2">No improvisamos sobre tu cabeza. Cada servicio, también el más rápido, sigue esta secuencia.</p>
         </div>
-
-        <div class="services-grid">
-            <div class="service-card">
-                <div class="service-header">
-                    <h3>Corte & Estilismo</h3>
-                    <span class="price">35 €</span>
-                </div>
-                <p>Asesoramiento de imagen, lavado con ritual de aromaterapia, corte de precisión a tijera/máquina y peinado de acabado.</p>
-            </div>
-
-            <div class="service-card">
-                <div class="service-header">
-                    <h3>Arreglo de Barba Pro</h3>
-                    <span class="price">22 €</span>
-                </div>
-                <p>Perfilado con navaja clásica, toallas calientes con aceites esenciales y tratamiento hidratante de barba.</p>
-            </div>
-
-            <div class="service-card">
-                <div class="service-header">
-                    <h3>Color & Matiz</h3>
-                    <span class="price">Desde 50 €</span>
-                </div>
-                <p>Coloración sin amoníaco, mechas balayage personalizadas y baños de color para potenciar el brillo natural.</p>
-            </div>
-
-            <div class="service-card">
-                <div class="service-header">
-                    <h3>Tratamiento Orgánico</h3>
-                    <span class="price">40 €</span>
-                </div>
-                <p>Hidratación profunda con keratina botánica y masaje capilar relajante para revitalizar el cuero cabelludo.</p>
-            </div>
-        </div>
+        <ol class="steps">
+          <li class="step" data-reveal>
+            <span class="step__num">01</span>
+            <h3 class="h3">Diagnóstico</h3>
+            <p>Leemos remolinos, densidad y textura, y hablamos de tu rutina real antes de proponer nada.</p>
+          </li>
+          <li class="step" data-reveal style="--d:1">
+            <span class="step__num">02</span>
+            <h3 class="h3">Propuesta</h3>
+            <p>Te enseñamos referencias concretas y te decimos con franqueza qué funcionará en tu pelo y qué no.</p>
+          </li>
+          <li class="step" data-reveal style="--d:2">
+            <span class="step__num">03</span>
+            <h3 class="h3">Ejecución</h3>
+            <p>Corte adaptado a tus facciones y color formulado en el momento, con tiempos de pausa medidos.</p>
+          </li>
+          <li class="step" data-reveal style="--d:3">
+            <span class="step__num">04</span>
+            <h3 class="h3">Mantenimiento</h3>
+            <p>Te vas con la pauta de lavado, el producto justo y una fecha orientativa para el siguiente repaso.</p>
+          </li>
+        </ol>
+      </div>
     </section>
 
-    <!-- FORMULARIO DE RESERVA RÁPIDA -->
-    <section id="reserva" class="booking-section">
-        <div class="booking-container">
-            <div class="booking-text">
-                <h2>Reserva tu espacio</h2>
-                <p>Elige el servicio que deseas y nos pondremos en contacto al instante para confirmar tu hora exacta en el salón.</p>
-            </div>
-            <form class="booking-form" id="booking-form">
-                <div class="input-group">
-                    <input type="text" placeholder="Tu Nombre" required>
-                    <input type="tel" placeholder="Teléfono" required>
-                </div>
-                <div class="input-group">
-                    <select id="service-select" class="custom-select">
-                        <option value="Corte">Corte & Estilismo (35 €)</option>
-                        <option value="Barba">Arreglo de Barba (22 €)</option>
-                        <option value="Color">Color & Matiz (50 €)</option>
-                        <option value="Tratamiento">Tratamiento Orgánico (40 €)</option>
-                    </select>
-                    <input type="date" required>
-                </div>
-                <button type="submit" class="btn-primary" style="width: 100%; border:none; cursor:pointer;">Confirmar Solicitud</button>
-            </form>
+    <!-- CARTA RESUMIDA -->
+    <section class="section is-dark" aria-labelledby="carta-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow" data-reveal>02 — Carta</p>
+            <h2 class="h2" id="carta-title" data-reveal style="--d:1">Servicios y tarifas, sin <em>letra pequeña</em>.</h2>
+          </div>
+          <p class="lead" data-reveal style="--d:2">Precios para cabello medio, con lavado y acabado incluidos. El diagnóstico nunca se cobra aparte.</p>
         </div>
+        <div class="menu-rows">
+          <a class="menu-row" href="servicios.html#corte" data-reveal>
+            <span class="menu-row__num">A</span>
+            <span class="menu-row__title">Corte &amp; Estilismo</span>
+            <span class="menu-row__desc">Corte adaptado a tus facciones, secados y recogidos.</span>
+            <span class="menu-row__time">15 min–1 h 15</span>
+            <span class="menu-row__price"><small>desde</small>16&nbsp;€</span>
+            <span class="menu-row__arrow" aria-hidden="true">→</span>
+          </a>
+          <a class="menu-row" href="servicios.html#color" data-reveal>
+            <span class="menu-row__num">B</span>
+            <span class="menu-row__title">Color &amp; Mechas</span>
+            <span class="menu-row__desc">Tinte de base vegetal, balayage y mechas finas.</span>
+            <span class="menu-row__time">30 min–3 h</span>
+            <span class="menu-row__price"><small>desde</small>22&nbsp;€</span>
+            <span class="menu-row__arrow" aria-hidden="true">→</span>
+          </a>
+          <a class="menu-row" href="servicios.html#barberia" data-reveal>
+            <span class="menu-row__num">C</span>
+            <span class="menu-row__title">Barbería &amp; Barba</span>
+            <span class="menu-row__desc">Degradados, navaja y afeitado con toalla caliente.</span>
+            <span class="menu-row__time">30 min–1 h 10</span>
+            <span class="menu-row__price"><small>desde</small>18&nbsp;€</span>
+            <span class="menu-row__arrow" aria-hidden="true">→</span>
+          </a>
+          <a class="menu-row" href="servicios.html#tratamientos" data-reveal>
+            <span class="menu-row__num">D</span>
+            <span class="menu-row__title">Tratamientos Capilares</span>
+            <span class="menu-row__desc">Hidratación, reparación de fibra y cuero cabelludo.</span>
+            <span class="menu-row__time">30 min–2 h 30</span>
+            <span class="menu-row__price"><small>desde</small>25&nbsp;€</span>
+            <span class="menu-row__arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+        <div class="menu-foot">
+          <p>20 servicios · duración estimada y precio final antes de empezar.</p>
+          <a class="btn btn--ghost-light" href="servicios.html">Ver carta completa <span class="btn__arrow" aria-hidden="true">→</span></a>
+        </div>
+      </div>
     </section>
 
-    <script src="js/app.js"></script>
+    <!-- FILOSOFÍA -->
+    <section class="section" aria-labelledby="filosofia-title">
+      <div class="container split">
+        <figure class="split__media" data-reveal>
+          <div class="frame">
+            <img
+              src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?auto=format&fit=crop&w=900&h=1125&q=75"
+              srcset="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?auto=format&fit=crop&w=600&h=750&q=75 600w,
+                      https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?auto=format&fit=crop&w=900&h=1125&q=75 900w"
+              sizes="(max-width: 900px) 100vw, 40vw"
+              width="900" height="1125"
+              alt="Estilista lavando el cabello de una clienta en el lavacabezas"
+              loading="lazy" decoding="async">
+          </div>
+          <figcaption class="caption"><span>Fig. 02</span><span>Lavado con masaje antes de cada corte</span></figcaption>
+        </figure>
+        <div class="split__text">
+          <p class="eyebrow" data-reveal>03 — Filosofía</p>
+          <h2 class="h2" id="filosofia-title" data-reveal style="--d:1">Menos sillones, más <em>tiempo</em> por persona.</h2>
+          <p class="prose" data-reveal style="--d:2">Trabajamos con cuatro puestos y agendas sin solapes: cuando estás en el sillón, tu estilista está contigo, no corriendo entre dos clientes.</p>
+          <p class="prose" data-reveal style="--d:2">Elegimos coloración de base vegetal, productos sin siliconas pesadas y técnicas que respetan cómo crece tu pelo, para que el resultado aguante semanas y no solo la foto de salida.</p>
+          <blockquote class="quote" data-reveal style="--d:3">
+            <p>«Un buen corte se nota a las seis semanas, no al salir por la puerta.»</p>
+            <cite>— Lucía Ferrer, dirección creativa</cite>
+          </blockquote>
+          <a class="text-link" href="elsalon.html" data-reveal style="--d:3">Conocer al equipo <span class="btn__arrow" aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALERÍA RESUMIDA -->
+    <section class="section section--deep" aria-labelledby="trabajos-title">
+      <div class="container">
+        <div class="head-link">
+          <div>
+            <p class="eyebrow" data-reveal>04 — Trabajos</p>
+            <h2 class="h2" id="trabajos-title" data-reveal style="--d:1">Cabezas reales, <em>luz natural</em>.</h2>
+          </div>
+          <a class="text-link" href="trabajos.html" data-reveal style="--d:2">Ver todos los trabajos <span class="btn__arrow" aria-hidden="true">→</span></a>
+        </div>
+        <div class="teaser">
+          <figure data-reveal>
+            <div class="frame">
+              <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=800&h=1000&q=75"
+                   width="800" height="1000" alt="Melena larga con balayage en tono miel, vista de espaldas"
+                   loading="lazy" decoding="async">
+            </div>
+            <figcaption class="caption"><span>Color</span><span>Balayage miel, raíz difuminada</span></figcaption>
+          </figure>
+          <figure data-reveal style="--d:1">
+            <div class="frame">
+              <img src="https://images.unsplash.com/photo-1622286342621-4bd786c2447c?auto=format&fit=crop&w=600&h=800&q=75"
+                   width="600" height="800" alt="Barbero cortando con tijera un pelo corto texturizado"
+                   loading="lazy" decoding="async">
+            </div>
+            <figcaption class="caption"><span>Barbería</span><span>Textura con tijera</span></figcaption>
+          </figure>
+          <figure data-reveal style="--d:2">
+            <div class="frame">
+              <img src="https://images.unsplash.com/photo-1580618672591-eb180b1a973f?auto=format&fit=crop&w=600&h=750&q=75"
+                   width="600" height="750" alt="Secado con cepillo redondo para dar volumen en la raíz"
+                   loading="lazy" decoding="async">
+            </div>
+            <figcaption class="caption"><span>Corte</span><span>Brushing con volumen</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section is-dark cta" aria-labelledby="cta-title">
+      <div class="container cta__inner">
+        <div>
+          <p class="eyebrow" data-reveal>Reserva</p>
+          <h2 class="h2" id="cta-title" data-reveal style="--d:1">Empieza por el diagnóstico. Lo demás lo decidimos <em>juntos</em>.</h2>
+        </div>
+        <div class="cta__actions" data-reveal style="--d:2">
+          <button type="button" class="btn btn--light" data-book>Reservar cita <span class="btn__arrow" aria-hidden="true">→</span></button>
+          <a class="btn btn--ghost-light" href="servicios.html">Consultar tarifas</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- PIE -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <a class="brand" href="index.html"><span class="brand__name">Lino<span>.</span></span><span class="brand__tag">Estudio de peluquería</span></a>
+          <p>Corte adaptado a tus facciones, coloración de base vegetal, barbería clásica y tratamientos capilares.</p>
+          <p class="footer__demo">Proyecto conceptual · Demo interactiva</p>
+        </div>
+        <div>
+          <h2 class="footer__title">Horario</h2>
+          <dl class="hours">
+            <div><dt>Martes – viernes</dt><dd>10:00–14:00<br>16:00–20:00</dd></div>
+            <div><dt>Sábado</dt><dd>09:30–15:00</dd></div>
+            <div><dt>Domingo y lunes</dt><dd>Cerrado</dd></div>
+          </dl>
+        </div>
+        <nav class="footer__nav" aria-label="Pie de página">
+          <h2 class="footer__title">Navegación</h2>
+          <ul>
+            <li><a href="index.html" aria-current="page">Inicio</a></li>
+            <li><a href="servicios.html">Servicios y tarifas</a></li>
+            <li><a href="trabajos.html">Trabajos</a></li>
+            <li><a href="elsalon.html">El salón y equipo</a></li>
+          </ul>
+        </nav>
+        <div class="footer__book">
+          <h2 class="footer__title">Reservas</h2>
+          <p>Online y en menos de un minuto. Si dudas entre dos servicios, elige el diagnóstico y lo resolvemos en el salón.</p>
+          <button type="button" class="btn btn--light btn--small" data-book>Reservar cita</button>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© <span data-year>2026</span> Lino · Estudio ficticio, sin dirección ni datos de contacto reales.</p>
+        <p>Web demo diseñada por Code by Rusu</p>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>
